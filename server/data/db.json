@@ -1,0 +1,306 @@
+{
+  "tasks": [
+    {
+      "id": "task-a888e39a",
+      "title": "Fulll stack",
+      "description": "",
+      "assignedTo": "Alex Morgan",
+      "startDate": "2026-12-03",
+      "dueDate": "2026-12-03",
+      "priority": "Low",
+      "status": "Completed",
+      "progress": 100,
+      "createdAt": "2026-12-03T04:47:49.682Z",
+      "updatedAt": "2026-12-03T04:47:49.682Z"
+    },
+    {
+      "id": "task-101",
+      "title": "Design system tokens & dark mode palette",
+      "description": "Establish semantic color variables, surface elevations, and contrast ratios across light and dark themes.",
+      "assignedTo": "Alex Morgan",
+      "startDate": "2026-11-21",
+      "dueDate": "2026-11-29",
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "createdAt": "2026-11-21T04:44:25.691Z",
+      "updatedAt": "2026-11-29T04:44:25.691Z"
+    },
+    {
+      "id": "task-102",
+      "title": "REST API authentication & validation middleware",
+      "description": "Add schema validation for task payloads, standardized error responses, and request logging.",
+      "assignedTo": "Priya Nair",
+      "startDate": "2026-11-23",
+      "dueDate": "2026-12-01",
+      "priority": "High",
+      "status": "In Progress",
+      "progress": 75,
+      "createdAt": "2026-11-23T04:44:25.691Z",
+      "updatedAt": "2026-12-02T20:44:25.691Z"
+    },
+    {
+      "id": "task-103",
+      "title": "Sprint Q4 database indexing & query tuning",
+      "description": "Create compound indexes on status, dueDate, and assignedTo fields in MongoDB.",
+      "assignedTo": "Liam Chen",
+      "startDate": "2026-11-24",
+      "dueDate": "2026-12-02",
+      "priority": "Medium",
+      "status": "In Progress",
+      "progress": 60,
+      "createdAt": "2026-11-24T04:44:25.691Z",
+      "updatedAt": "2026-12-02T14:44:25.691Z"
+    },
+    {
+      "id": "task-104",
+      "title": "Implement Redux Toolkit async task slices",
+      "description": "Wire fetch-based REST integration with loading, error, and optimistic status transitions.",
+      "assignedTo": "Alex Morgan",
+      "startDate": "2026-11-27",
+      "dueDate": "2026-12-05",
+      "priority": "High",
+      "status": "In Progress",
+      "progress": 80,
+      "createdAt": "2026-11-27T04:44:25.691Z",
+      "updatedAt": "2026-12-03T01:44:25.691Z"
+    },
+    {
+      "id": "task-105",
+      "title": "Build weekly & monthly analytics charts",
+      "description": "Create responsive SVG progress charts for completion rates and daily logged work hours.",
+      "assignedTo": "Sofia Alvarez",
+      "startDate": "2026-11-29",
+      "dueDate": "2026-12-07",
+      "priority": "Medium",
+      "status": "In Progress",
+      "progress": 50,
+      "createdAt": "2026-11-29T04:44:25.691Z",
+      "updatedAt": "2026-12-02T22:44:25.691Z"
+    },
+    {
+      "id": "task-106",
+      "title": "Write onboarding documentation for contributors",
+      "description": "Document local setup, MongoDB connection string configuration, and API endpoints.",
+      "assignedTo": "Marcus Reed",
+      "startDate": "2026-11-19",
+      "dueDate": "2026-11-27",
+      "priority": "Low",
+      "status": "Completed",
+      "progress": 100,
+      "createdAt": "2026-11-19T04:44:25.691Z",
+      "updatedAt": "2026-11-27T08:44:25.691Z"
+    },
+    {
+      "id": "task-107",
+      "title": "Responsive mobile drawer & keyboard shortcuts",
+      "description": "Ensure tablet and mobile breakpoints collapse the sidebar cleanly with focus management.",
+      "assignedTo": "Alex Morgan",
+      "startDate": "2026-12-01",
+      "dueDate": "2026-12-08",
+      "priority": "Medium",
+      "status": "Not Started",
+      "progress": 0,
+      "createdAt": "2026-12-01T04:44:25.691Z",
+      "updatedAt": "2026-12-01T04:44:25.691Z"
+    },
+    {
+      "id": "task-108",
+      "title": "Export CSV & print-ready executive report view",
+      "description": "Allow managers to download filtered task tables and print monthly progress summaries.",
+      "assignedTo": "Priya Nair",
+      "startDate": "2026-12-03",
+      "dueDate": "2026-12-11",
+      "priority": "Low",
+      "status": "Not Started",
+      "progress": 0,
+      "createdAt": "2026-12-02T16:44:25.691Z",
+      "updatedAt": "2026-12-02T16:44:25.691Z"
+    },
+    {
+      "id": "task-109",
+      "title": "Automated nightly backup verification script",
+      "description": "Verify MongoDB snapshot integrity and alert Slack channel on checksum mismatch.",
+      "assignedTo": "Liam Chen",
+      "startDate": "2026-11-17",
+      "dueDate": "2026-11-25",
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "createdAt": "2026-11-17T04:44:25.691Z",
+      "updatedAt": "2026-11-25T04:44:25.691Z"
+    },
+    {
+      "id": "task-110",
+      "title": "Accessibility audit on task modal & tables",
+      "description": "Audit ARIA attributes, label associations, and contrast compliance across all forms.",
+      "assignedTo": "Alex Morgan",
+      "startDate": "2026-11-25",
+      "dueDate": "2026-11-30",
+      "priority": "Medium",
+      "status": "Completed",
+      "progress": 100,
+      "createdAt": "2026-11-25T04:44:25.691Z",
+      "updatedAt": "2026-11-30T04:44:25.691Z"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-9b3f770f",
+      "taskId": "task-a888e39a",
+      "taskTitle": "Fulll stack",
+      "actor": "Alex Morgan",
+      "action": "created",
+      "details": "Created task assigned to Alex Morgan (Low priority)",
+      "createdAt": "2026-12-03T04:47:49.682Z"
+    },
+    {
+      "id": "act-201",
+      "taskId": "task-104",
+      "taskTitle": "Implement Redux Toolkit async task slices",
+      "actor": "Alex Morgan",
+      "action": "progress_logged",
+      "details": "Logged 3.5h of work and updated progress to 80%",
+      "createdAt": "2026-12-03T01:44:25.691Z"
+    },
+    {
+      "id": "act-202",
+      "taskId": "task-105",
+      "taskTitle": "Build weekly & monthly analytics charts",
+      "actor": "Sofia Alvarez",
+      "action": "progress_logged",
+      "details": "Logged 2.5h of work and updated progress to 50%",
+      "createdAt": "2026-12-02T22:44:25.691Z"
+    },
+    {
+      "id": "act-203",
+      "taskId": "task-102",
+      "taskTitle": "REST API authentication & validation middleware",
+      "actor": "Priya Nair",
+      "action": "updated",
+      "details": "Updated progress from 60% to 75%",
+      "createdAt": "2026-12-02T20:44:25.691Z"
+    },
+    {
+      "id": "act-204",
+      "taskId": "task-108",
+      "taskTitle": "Export CSV & print-ready executive report view",
+      "actor": "Priya Nair",
+      "action": "created",
+      "details": "Created task assigned to Priya Nair (Low priority)",
+      "createdAt": "2026-12-02T16:44:25.691Z"
+    },
+    {
+      "id": "act-205",
+      "taskId": "task-110",
+      "taskTitle": "Accessibility audit on task modal & tables",
+      "actor": "Alex Morgan",
+      "action": "status_changed",
+      "details": "Marked task as Completed (100%)",
+      "createdAt": "2026-11-30T04:44:25.691Z"
+    },
+    {
+      "id": "act-206",
+      "taskId": "task-101",
+      "taskTitle": "Design system tokens & dark mode palette",
+      "actor": "Alex Morgan",
+      "action": "status_changed",
+      "details": "Marked task as Completed (100%)",
+      "createdAt": "2026-11-29T04:44:25.691Z"
+    }
+  ],
+  "workLogs": [
+    {
+      "id": "log-301",
+      "taskId": "task-104",
+      "taskTitle": "Implement Redux Toolkit async task slices",
+      "person": "Alex Morgan",
+      "date": "2026-12-03",
+      "hoursSpent": 3.5,
+      "progressAfter": 80,
+      "note": "Completed thunks and optimistic error rollback",
+      "createdAt": "2026-12-03T01:44:25.691Z"
+    },
+    {
+      "id": "log-302",
+      "taskId": "task-105",
+      "taskTitle": "Build weekly & monthly analytics charts",
+      "person": "Sofia Alvarez",
+      "date": "2026-12-03",
+      "hoursSpent": 2.5,
+      "progressAfter": 50,
+      "note": "Added responsive SVG donut and bar chart tooltips",
+      "createdAt": "2026-12-02T22:44:25.691Z"
+    },
+    {
+      "id": "log-303",
+      "taskId": "task-102",
+      "taskTitle": "REST API authentication & validation middleware",
+      "person": "Priya Nair",
+      "date": "2026-12-02",
+      "hoursSpent": 4,
+      "progressAfter": 75,
+      "note": "Added payload schema checks and HTTP 400 formatting",
+      "createdAt": "2026-12-02T04:44:25.691Z"
+    },
+    {
+      "id": "log-304",
+      "taskId": "task-103",
+      "taskTitle": "Sprint Q4 database indexing & query tuning",
+      "person": "Liam Chen",
+      "date": "2026-12-01",
+      "hoursSpent": 3,
+      "progressAfter": 60,
+      "note": "Benchmarked aggregation pipeline on 50k sample docs",
+      "createdAt": "2026-12-01T04:44:25.691Z"
+    },
+    {
+      "id": "log-305",
+      "taskId": "task-110",
+      "taskTitle": "Accessibility audit on task modal & tables",
+      "person": "Alex Morgan",
+      "date": "2026-11-30",
+      "hoursSpent": 4.5,
+      "progressAfter": 100,
+      "note": "Verified keyboard focus traps and contrast compliance",
+      "createdAt": "2026-11-30T04:44:25.691Z"
+    },
+    {
+      "id": "log-306",
+      "taskId": "task-101",
+      "taskTitle": "Design system tokens & dark mode palette",
+      "person": "Alex Morgan",
+      "date": "2026-11-29",
+      "hoursSpent": 5,
+      "progressAfter": 100,
+      "note": "Finalized Tailwind dark class palette across cards",
+      "createdAt": "2026-11-29T04:44:25.691Z"
+    },
+    {
+      "id": "log-307",
+      "taskId": "task-106",
+      "taskTitle": "Write onboarding documentation for contributors",
+      "person": "Marcus Reed",
+      "date": "2026-11-27",
+      "hoursSpent": 3.5,
+      "progressAfter": 100,
+      "note": "Published setup guide and API reference",
+      "createdAt": "2026-11-27T04:44:25.691Z"
+    }
+  ],
+  "settings": {
+    "id": "default-settings",
+    "currentUser": "Alex Morgan",
+    "roleTitle": "Product Engineering Lead",
+    "theme": "light",
+    "dailyTargetHours": 6,
+    "defaultView": "table",
+    "teamMembers": [
+      "Alex Morgan",
+      "Priya Nair",
+      "Liam Chen",
+      "Sofia Alvarez",
+      "Marcus Reed"
+    ]
+  }
+}
